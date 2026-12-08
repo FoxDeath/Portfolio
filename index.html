@@ -694,6 +694,8 @@
 
   .edu-school { color: var(--text-muted); font-size: 0.9rem; }
 
+  .edu-note { color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.6; }
+
   .edu-badge {
     position: absolute;
     top: 1rem; right: 1rem;
@@ -832,8 +834,8 @@
   </div>
   <div class="about-grid">
     <div class="about-text reveal">
-      <p>I'm a <strong>Unity game developer</strong> based in Copenhagen, currently pursuing a <strong>Master's in Games</strong> at the IT University of Copenhagen. I've spent the last five years building, shipping, and leading game projects, from co-founding a startup to managing junior devs as a lead programmer.</p>
-      <p>My journey started with a <strong>Bachelor's in Computer Science</strong> and a startup incubator that turned into <strong>Empty Box</strong>, a company where I took a game from concept to release on Steam. From there I moved on to <strong>Runic Dices Entertainment</strong> as Lead Unity Developer, overseeing architecture, scheduling, and mentoring a team of 3–5 developers.</p>
+      <p>I'm a <strong>Unity game developer</strong> and software engineer based in Copenhagen, with a <strong>Master's in Games</strong> from the IT University of Copenhagen. I've spent five years building and shipping games, from co-founding a startup to managing junior developers at Runic Dices.</p>
+      <p>My journey started with a <strong>Bachelor's in Computer Science</strong> and a startup incubator that turned into <strong>Empty Box</strong>, a company where I took a game from concept to release on Steam. From there I moved on to <strong>Runic Dices Entertainment</strong> as a Unity Developer, building gameplay systems for Nanokings, helping plan the development schedule, and managing a team of 3–5 junior developers. Most recently I was <strong>Lead Programmer at DADIU</strong>, where our team released Tracebound on Steam.</p>
       <p>I thrive in fast-paced environments where creative problem-solving meets technical execution. Whether it's designing movement systems, building roguelite mechanics, or presenting at industry events, I'm always looking for the next challenge.</p>
     </div>
     <div class="about-stats reveal">
@@ -1047,25 +1049,40 @@
   </div>
   <div class="timeline reveal">
     <div class="timeline-item">
-      <div class="timeline-date">AUG 2023 - AUG 2025</div>
-      <div class="timeline-role">Lead Unity Developer</div>
-      <div class="timeline-company">Runic Dices Entertainment</div>
+      <div class="timeline-date">AUG 2025 - DEC 2025</div>
+      <div class="timeline-role">Lead Programmer</div>
+      <div class="timeline-company">DADIU (National Academy of Digital Interactive Entertainment)</div>
       <ul class="timeline-details">
-        <li>Managed 3–5 junior developers, delegating and reviewing programming tasks</li>
-        <li>Collaborated with a Producer to plan development schedules</li>
+        <li>Lead Programmer for a semester-long programme simulating a game development studio, during which the team made 3 games</li>
+        <li>Released Tracebound on Steam (Feb 2026)</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">AUG 2023 - AUG 2025</div>
+      <div class="timeline-role">Unity Developer</div>
+      <div class="timeline-company">Runic Dices Entertainment · Odense</div>
+      <ul class="timeline-details">
+        <li>Worked on Nanokings, the studio's upcoming roguelite action game, set to release on Steam</li>
+        <li>Built scalable, well-documented gameplay systems that let designers create content quickly without developer input</li>
+        <li>Optimized performance by refactoring inefficient code</li>
+        <li>Managed 3–5 junior developers by delegating and reviewing programming tasks, and planned work for the programming team</li>
+        <li>Helped plan the development schedule together with a Producer</li>
+        <li>Worked with REST APIs for the Nanokings backend, calling them from the game</li>
+        <li>Started building a framework that collects user analytics data for testing purposes</li>
         <li>Documented changes following the completion of each task</li>
-        <li>Led development of Nanokings, a roguelite Hack & Hell game</li>
       </ul>
     </div>
     <div class="timeline-item">
       <div class="timeline-date">AUG 2020 - AUG 2023</div>
       <div class="timeline-role">Co-Founder & Unity Developer</div>
-      <div class="timeline-company">Empty Box</div>
+      <div class="timeline-company">Empty Box · Aalborg</div>
       <ul class="timeline-details">
-        <li>Created a startup during the university's Start-up Incubator program</li>
-        <li>Fully developed and released NanoHive on Steam</li>
-        <li>Presented the game at industry events and networked with professionals</li>
-        <li>Learned to be an independent, self-sustained developer and entrepreneur</li>
+        <li>Created a start-up during the 4th semester of university as part of the Start-up Incubator</li>
+        <li>Fully developed a one-year game project, NanoHive, and released it on Steam (Sep 2022)</li>
+        <li>Integrated Steam achievements and third-party leaderboards (LootLocker) into NanoHive, using the LootLocker REST API</li>
+        <li>Handled player bug reports and questions for NanoHive</li>
+        <li>Presented and demoed the game at busy industry events, explaining it to players, industry people and investors</li>
+        <li>Learned to work independently and self-sufficiently</li>
       </ul>
     </div>
   </div>
@@ -1085,8 +1102,12 @@
       <div class="skill-cat-title">Game Engines</div>
       <div class="skill-items">
         <span class="skill-item">Unity</span>
-        <span class="skill-item">Unreal Engine</span>
+        <span class="skill-item">Unreal Engine 5</span>
         <span class="skill-item">Godot</span>
+        <span class="skill-item">Steamworks</span>
+        <span class="skill-item">LootLocker</span>
+        <span class="skill-item">Multiplayer Networking</span>
+        <span class="skill-item">Game Analytics</span>
       </div>
     </div>
     <div class="skill-category">
@@ -1094,11 +1115,41 @@
       <div class="skill-cat-title">Languages</div>
       <div class="skill-items">
         <span class="skill-item">C#</span>
+        <span class="skill-item">.NET</span>
         <span class="skill-item">C++</span>
         <span class="skill-item">Python</span>
         <span class="skill-item">Java</span>
         <span class="skill-item">JavaScript</span>
+        <span class="skill-item">SQL</span>
         <span class="skill-item">GDScript</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-icon">🌐</div>
+      <div class="skill-cat-title">Web & Data</div>
+      <div class="skill-items">
+        <span class="skill-item">REST APIs</span>
+        <span class="skill-item">ASP.NET</span>
+        <span class="skill-item">Microsoft SQL Server</span>
+        <span class="skill-item">MySQL</span>
+        <span class="skill-item">JSON / XML</span>
+        <span class="skill-item">CSS & Front-end Basics</span>
+        <span class="skill-item">OAuth / OIDC</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-icon">🧪</div>
+      <div class="skill-cat-title">Testing & Engineering</div>
+      <div class="skill-items">
+        <span class="skill-item">CI/CD & Build Servers</span>
+        <span class="skill-item">NUnit / xUnit</span>
+        <span class="skill-item">Postman</span>
+        <span class="skill-item">Log Troubleshooting</span>
+        <span class="skill-item">Performance Profiling</span>
+        <span class="skill-item">Test Cases & Test Plans</span>
+        <span class="skill-item">Playtesting</span>
+        <span class="skill-item">Workflow Automation</span>
+        <span class="skill-item">AI-assisted Development</span>
       </div>
     </div>
     <div class="skill-category">
@@ -1107,8 +1158,11 @@
       <div class="skill-items">
         <span class="skill-item">Git / GitHub</span>
         <span class="skill-item">Jira</span>
+        <span class="skill-item">Confluence</span>
         <span class="skill-item">Trello</span>
-        <span class="skill-item">Steamworks</span>
+        <span class="skill-item">Photoshop</span>
+        <span class="skill-item">Figma</span>
+        <span class="skill-item">Microsoft 365</span>
         <span class="skill-item">Visual Studio</span>
         <span class="skill-item">Rider</span>
       </div>
@@ -1121,8 +1175,18 @@
         <span class="skill-item">Team Leadership</span>
         <span class="skill-item">Game Architecture</span>
         <span class="skill-item">Agile / Scrum</span>
+        <span class="skill-item">Project Planning</span>
         <span class="skill-item">Prototyping</span>
         <span class="skill-item">Publishing</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <div class="skill-cat-icon">🗣️</div>
+      <div class="skill-cat-title">Spoken Languages</div>
+      <div class="skill-items">
+        <span class="skill-item">English (Fluent)</span>
+        <span class="skill-item">Romanian</span>
+        <span class="skill-item">Danish (Beginner)</span>
       </div>
     </div>
   </div>
@@ -1138,16 +1202,18 @@
   </div>
   <div class="edu-grid reveal">
     <div class="edu-card">
-      <span class="edu-badge badge-current">In Progress</span>
-      <div class="edu-date">SEP 2024 - 2026</div>
+      <span class="edu-badge badge-complete">Completed</span>
+      <div class="edu-date">SEP 2024 - JUN 2026</div>
       <div class="edu-degree">Master's in Games</div>
       <div class="edu-school">IT University of Copenhagen</div>
+      <p class="edu-note">Coursework: Game Programming, Foundations of Game AI, Data-Driven Design &amp; Development, Graphics Programming, Game World Design</p>
     </div>
     <div class="edu-card">
       <span class="edu-badge badge-complete">Completed</span>
       <div class="edu-date">SEP 2018 - JUN 2022</div>
       <div class="edu-degree">Bachelor's in Computer Science</div>
       <div class="edu-school">University College of Northern Denmark</div>
+      <p class="edu-note">Thesis: CI/CD automation for game development, including a working pipeline that ran automated unit and system tests in Unity</p>
     </div>
   </div>
 </section>
